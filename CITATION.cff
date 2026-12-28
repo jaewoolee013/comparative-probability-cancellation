@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the research note and indicate the version of the verification files used."
+type: software
+title: "Cancellation bounds for comparative probability orders — verification materials"
+authors:
+  - family-names: Lee
+    given-names: Jaewoo
+version: "0.1.0"
+date-released: 2026-12-29
+repository-code: "https://github.com/jaewoolee013/comparative-probability-cancellation"
+abstract: "Lean proofs and exact computational checks for the cancellation thresholds f and g of comparative probability orders, including f(7) = 7, f(9) = 10 and g(n) = n for all n at least seven."
+preferred-citation:
+  type: report
+  title: "Cancellation bounds for comparative probability orders"
+  authors:
+    - family-names: Lee
+      given-names: Jaewoo
+  year: 2026
+  version: "0.1.0"
+  url: "https://github.com/jaewoolee013/comparative-probability-cancellation/blob/main/RESEARCH-NOTE.md"
