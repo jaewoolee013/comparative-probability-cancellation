@@ -1,0 +1,47 @@
+Events, pairs, direction classes: 128 8128 1093
+Class sizes: [8, 8, 4, 4, 2, 2, 2]
+Omit class 1 dot products [-6, 1, 1, 1, 1, 1, 1] strict minimum off class 1
+Omit class 2 dot products [1, -6, 1, 1, 1, 1, 1] strict minimum off class 1
+Omit class 3 dot products [1, 1, -6, 1, 1, 1, 1] strict minimum off class 1
+Omit class 4 dot products [1, 1, 1, -6, 1, 1, 1] strict minimum off class 1
+Omit class 5 dot products [1, 1, 1, 1, -6, 1, 1] strict minimum off class 1
+Omit class 6 dot products [1, 1, 1, 1, 1, -6, 1] strict minimum off class 1
+Omit class 7 dot products [1, 1, 1, 1, 1, 1, -6] strict minimum off class 1
+Minimal inconsistent subsets: 8192
+Minimum pair reversals: 2
+Thresholds for 50, 90 and 95 percent: [4617, 6634, 7076]
+0 0
+6 0
+7 1.7662695611407E-20
+100 2.4786368308227E-10
+1000 0.00085931498525289
+2000 0.029470760741616
+4064 0.36786977057012
+4616 0.49990735785371
+4617 0.50014735987557
+6000 0.80058129746582
+6633 0.89988637232763
+6634 0.90001829876495
+7075 0.94999344727389
+7076 0.95008780845271
+8000 0.99926177896545
+8126 0.99999990916833
+8127 1
+8128 1
+Checks passed
+Uniform directions, exact worst case
+target 1/2 first k 991
+990 0.49915273981775
+991 0.50270362312946
+target 9/10 first k 1077
+1076 0.89580277762810
+1077 0.90166316963127
+target 19/20 first k 1086
+1085 0.94974116860441
+1086 0.95590260343317
+All checks passed
+Uniform mixed directions, exact worst case
+target 1/2 first k 876
+target 9/10 first k 952
+target 19/20 first k 959
+Mixed-direction checks passed
