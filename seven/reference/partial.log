@@ -1,0 +1,2 @@
+'F7.Partial.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F7.Partial.exact_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+block=0 module=0 leaf token= 14 weight= [1, 1, 0, 0, 0, 0, 0] new= [0, 1, 0, 0, 0, 0, 0]
+direct_bad.log 1 REJECT module 0 block 0 bad weight
+
+lean_bad.log 1 Bad.lean:3:0: error: (kernel) application type mismatch
+  F7.Star.sound0 F7.Star.con
+    (F7.Star.T.step F7.Star.E.e7
+      (F7.Star.T.step F7.Star.E.e1060
+        (F7.Star.T.step F7.Star.E.e763
+          (F7.Star.T.step F7.Star.E.e745
+            (F7.Star.T.step F7.Star.E.e979
+           
+NEGATIVE_OK

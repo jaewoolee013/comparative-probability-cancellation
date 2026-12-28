@@ -1,0 +1,4 @@
+'F7.Audit.fromFunctional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F7.Audit.equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F7.Audit.boundEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F7.Audit.f7_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]

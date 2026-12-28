@@ -1,0 +1,24 @@
+ALL 2624 MODULE EXIT CODES AND AXIOM LOGS OK
+Top exit 0 'F7.Star.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Full exit 0 seven : Width 7
+criterion : ∀ (R : Rel), Comparative R → (Weighted R ↔ ¬Violation R 7)
+'F7.coverInit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F7.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F7.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Paper exit 0 Paper.lean:71:28: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'F7.Paper.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F7.Paper.f_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bridge exit 0 'F7.Audit.fromFunctional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F7.Audit.equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F7.Audit.boundEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F7.Audit.f7_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FINAL_RECHECK_OK
