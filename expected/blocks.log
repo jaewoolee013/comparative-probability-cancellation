@@ -1,0 +1,12 @@
+direct 7 pairs 7 rank 6 abs relation [1, 1, 1, 1, 1, 1, 1]
+direct 8 pairs 8 rank 7 abs relation [1, 1, 1, 1, 1, 1, 1, 1]
+direct 9 pairs 9 rank 8 abs relation [1, 1, 1, 1, 1, 1, 1, 1, 1]
+direct 10 pairs 10 rank 9 abs relation [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+direct 11 pairs 11 rank 10 abs relation [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+top 7 d 175 pairs 8 rank 7 carry sums up to sign (-5, 4)
+top 8 d 413 pairs 9 rank 8 carry sums up to sign (5, -4)
+top 9 d 1769 pairs 10 rank 9 carry sums up to sign (5, -4)
+top 10 d 3299 pairs 11 rank 10 carry sums up to sign (5, -4)
+block 4 all local solutions checked, rank 4, positive extension (2, 1, 1, 2)
+block 5 all local solutions checked, rank 4, positive extension (1, 1, 1, 1)
+All base cases, carry rules, finite induction ingredients passed.
